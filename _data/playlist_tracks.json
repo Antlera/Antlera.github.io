@@ -3,25 +3,32 @@
   "playlist_url": "https://music.163.com/playlist?id=436513472",
   "tracks": [
     {
+      "title": "黑洞",
+      "artist": "陈奕迅",
+      "cover": "https://p3.music.126.net/JmNbYpBbsE7SLsnM_j0xvw==/7938473953631427.jpg?param=160y160",
+      "url": "https://music.163.com/song?id=33111724",
+      "yt": "Mr8NaPtPPRk"
+    },
+    {
       "title": "why didn't you call???",
       "artist": "Saint Harison",
       "cover": "https://p4.music.126.net/bcdt8KZIK1OZovhW_LmAwQ==/109951171900817560.jpg?param=160y160",
       "url": "https://music.163.com/song?id=1988671321",
-      "yt": ""
+      "yt": "YfSVQZ1f2VU"
     },
     {
       "title": "R&B Way",
       "artist": "伊赫",
-      "cover": "https://p3.music.126.net/7Qua93SGYrFrLDcoivSWAA==/109951173519161515.jpg?param=160y160",
+      "cover": "https://p4.music.126.net/7Qua93SGYrFrLDcoivSWAA==/109951173519161515.jpg?param=160y160",
       "url": "https://music.163.com/song?id=3402747866",
-      "yt": ""
+      "yt": "zt9t3VfUcNk"
     },
     {
       "title": "By The Sleepy Lagoon",
       "artist": "Eric Coates",
       "cover": "https://p3.music.126.net/AdRuYuuns6ZxzNRu7CZgSw==/18343152486633178.jpg?param=160y160",
       "url": "https://music.163.com/song?id=464728417",
-      "yt": ""
+      "yt": "sNac1AXQFps"
     },
     {
       "title": "萨蒂《第一号裸体舞曲》",
@@ -35,42 +42,35 @@
       "artist": "Michael Dulin",
       "cover": "https://p4.music.126.net/Wnq4mhZ20Bw1Cu0DqDskcA==/109951164495008478.jpg?param=160y160",
       "url": "https://music.163.com/song?id=1771729",
-      "yt": ""
+      "yt": "WLa2FJVDzzc"
     },
     {
       "title": "Imbre",
       "artist": "Jordan Critz",
-      "cover": "https://p4.music.126.net/EkWSwNDaRGO63fhAcoXsSA==/109951166298120327.jpg?param=160y160",
+      "cover": "https://p3.music.126.net/EkWSwNDaRGO63fhAcoXsSA==/109951166298120327.jpg?param=160y160",
       "url": "https://music.163.com/song?id=1870690301",
-      "yt": ""
+      "yt": "CAQaWfhHDyI"
     },
     {
       "title": "Carry on Wayward Son",
       "artist": "Kansas",
       "cover": "https://p4.music.126.net/jqD07nKcopbaAGPawRBMUg==/109951165992968847.jpg?param=160y160",
       "url": "https://music.163.com/song?id=19019976",
-      "yt": ""
+      "yt": "P5ZJui3aPoQ"
     },
     {
       "title": "Over And Over",
       "artist": "Rachael Yamagata",
       "cover": "https://p4.music.126.net/jRUHQ3Ect0kIkXvmFfCVPA==/18619129906453908.jpg?param=160y160",
       "url": "https://music.163.com/song?id=18733269",
-      "yt": ""
+      "yt": "GOjnLjsdLn0"
     },
     {
       "title": "Don't Be So Serious",
       "artist": "Low Roar",
-      "cover": "https://p4.music.126.net/T7CfAIy9BGu80xIIflmcAg==/109951168959882340.jpg?param=160y160",
+      "cover": "https://p3.music.126.net/T7CfAIy9BGu80xIIflmcAg==/109951168959882340.jpg?param=160y160",
       "url": "https://music.163.com/song?id=1419191927",
-      "yt": ""
-    },
-    {
-      "title": "日落归山海",
-      "artist": "诅咒之翼·Cursewing",
-      "cover": "https://p3.music.126.net/yWZQ1Q82uWVTwVacAk7bAA==/109951174136221010.jpg?param=160y160",
-      "url": "https://music.163.com/song?id=3451102815",
-      "yt": ""
+      "yt": "IB1URcYIaOE"
     }
   ]
 }
