@@ -3,9 +3,16 @@
   "playlist_url": "https://music.163.com/playlist?id=436513472",
   "tracks": [
     {
+      "title": "01 Earth  大地",
+      "artist": "J3 Trio",
+      "cover": "https://p4.music.126.net/hXhh-Hm2U_s09OqHljjsmg==/18249693998188062.jpg?param=160y160",
+      "url": "https://music.163.com/song?id=418326533",
+      "yt": "vqzRvC98ovc"
+    },
+    {
       "title": "黑洞",
       "artist": "陈奕迅",
-      "cover": "https://p3.music.126.net/JmNbYpBbsE7SLsnM_j0xvw==/7938473953631427.jpg?param=160y160",
+      "cover": "https://p4.music.126.net/JmNbYpBbsE7SLsnM_j0xvw==/7938473953631427.jpg?param=160y160",
       "url": "https://music.163.com/song?id=33111724",
       "yt": "Mr8NaPtPPRk"
     },
@@ -26,14 +33,14 @@
     {
       "title": "By The Sleepy Lagoon",
       "artist": "Eric Coates",
-      "cover": "https://p3.music.126.net/AdRuYuuns6ZxzNRu7CZgSw==/18343152486633178.jpg?param=160y160",
+      "cover": "https://p4.music.126.net/AdRuYuuns6ZxzNRu7CZgSw==/18343152486633178.jpg?param=160y160",
       "url": "https://music.163.com/song?id=464728417",
       "yt": "sNac1AXQFps"
     },
     {
       "title": "萨蒂《第一号裸体舞曲》",
       "artist": "卢卡费德里科",
-      "cover": "https://p4.music.126.net/l5uNzxPvhsmxFh_r9BRFvg==/109951172358653264.jpg?param=160y160",
+      "cover": "https://p3.music.126.net/l5uNzxPvhsmxFh_r9BRFvg==/109951172358653264.jpg?param=160y160",
       "url": "https://music.163.com/song?id=3322956158",
       "yt": ""
     },
@@ -64,13 +71,6 @@
       "cover": "https://p4.music.126.net/jRUHQ3Ect0kIkXvmFfCVPA==/18619129906453908.jpg?param=160y160",
       "url": "https://music.163.com/song?id=18733269",
       "yt": "GOjnLjsdLn0"
-    },
-    {
-      "title": "Don't Be So Serious",
-      "artist": "Low Roar",
-      "cover": "https://p4.music.126.net/T7CfAIy9BGu80xIIflmcAg==/109951168959882340.jpg?param=160y160",
-      "url": "https://music.163.com/song?id=1419191927",
-      "yt": "IB1URcYIaOE"
     }
   ]
 }
