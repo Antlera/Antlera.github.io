@@ -22,7 +22,8 @@ env:
 jobs:
   check:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    # pinned: Ruby 3.2.2 below has no prebuilt package for ubuntu-26.04, which ubuntu-latest now points to
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4

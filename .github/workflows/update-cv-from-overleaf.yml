@@ -46,6 +46,9 @@ jobs:
           authed=$(printf '%s' "$REPO_URL" | sed -E "s|^https://([^/@]+@)?|https://git:${TOKEN}@|")
           git clone --depth=1 "$authed" overleaf-cv
           ls overleaf-cv
+          # Build with the time of the last Overleaf edit. Otherwise the PDF gets a new
+          # timestamp and new font tags on every run and always looks changed.
+          echo "SOURCE_DATE_EPOCH=$(git -C overleaf-cv log -1 --format=%ct)" >> "$GITHUB_ENV"
 
       - name: Detect root .tex file
         id: detect
@@ -82,6 +85,7 @@ jobs:
         run: |
           set -euo pipefail
           docker run --rm \
+            -e SOURCE_DATE_EPOCH \
             -v "$PWD/overleaf-cv:/work" \
             -w /work \
             texlive/texlive:TL2024-historic \
@@ -114,6 +118,8 @@ jobs:
             exit 0
           fi
           git commit -m "chore(cv): refresh CV.pdf from Overleaf"
+          # another scheduled update may have pushed in the meantime
+          git pull --rebase origin master
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

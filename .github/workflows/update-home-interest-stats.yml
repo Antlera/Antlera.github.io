@@ -2,8 +2,9 @@ name: Update homepage interest stats
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 6 * * *"
+  # Off: no page shows these numbers, and the GA_SERVICE_ACCOUNT_JSON secret is not set.
+  # schedule:
+  #   - cron: "17 6 * * *"
 
 permissions:
   contents: write
