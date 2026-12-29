@@ -242,6 +242,7 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - storied-chariot-*.json # Google service-account key, must never be copied into _site
   - vendor
 keep_files:
   - CNAME

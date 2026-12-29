@@ -1,6 +1,12 @@
 {
   "work": [
     {
+      "name": "ByteDance Seed",
+      "position": "Student Researcher",
+      "startDate": "2026-11",
+      "summary": "Student researcher at ByteDance Seed."
+    },
+    {
       "name": "AntGroup AI Infrastructure Group",
       "position": "Research Intern",
       "startDate": "2023-09",
@@ -11,24 +17,41 @@
   ],
   "education": [
     {
-      "institution": "University of Viriginia, Charlottesville, VA, United States",
+      "institution": "University of Virginia, Charlottesville, VA, United States",
       "location": "VA, United States",
-      "url": "https://www.uzh.ch/",
+      "url": "https://www.virginia.edu/",
       "area": "Computer Science",
       "studyType": "PhD",
       "startDate": "2024",
-      "endDate": "now",
-      "score": "10"
+      "endDate": "now"
     },
     {
       "institution": "Sichuan University, Chengdu, China",
       "location": "Chengdu, China",
-      "url": "https://www.ethz.ch/",
+      "url": "https://www.scu.edu.cn/",
       "area": "Computer Engineering",
       "studyType": "Bachelor",
-      "startDate": "2019",
-      "endDate": "2024",
-      "score": "10"
+      "startDate": "2020",
+      "endDate": "2024"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Distinguished Artifact Award",
+      "date": "2026",
+      "awarder": "SOSP 2026",
+      "summary": "TensorDex: Rethinking AI Model Hub with Tensor-Centric Compression"
+    },
+    {
+      "title": "Best Paper Award",
+      "date": "2026",
+      "awarder": "WISE 2026 (27th International Conference on Web Information Systems Engineering)",
+      "summary": "Scorpio: Serving the Right Requests at the Right Time for Heterogeneous SLOs in LLM Inference"
+    },
+    {
+      "title": "Distinguished AEC Award",
+      "date": "2026",
+      "awarder": "EuroSys 2026"
     }
   ],
   "projects": [

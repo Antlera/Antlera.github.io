@@ -21,7 +21,7 @@ vis:
 
 storage:
   - title: "TensorDex: Rethinking AI Model Hub with Tensor-Centric Compression"
-    venue: "SOSP '26"
+    venue: "SOSP '26 · Distinguished Artifact Award"
     tag: "first author"
     desc: "A tensor-centric storage layer for AI model hubs — compressing checkpoints by exploiting their internal structure."
     img: # add a path under assets/img/ when ready
@@ -38,6 +38,15 @@ storage:
       - { label: "pdf", url: "https://arxiv.org/abs/2505.06252" }
 
 inference:
+  - title: "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes"
+    venue: "arXiv '26"
+    tag: "first author"
+    lead: true # shown first and full width on the homepage
+    desc: "Serving clusters that evolve their own scheduling policies in about two minutes per iteration, then switch to them live without interrupting jobs."
+    img:
+    links:
+      - { label: "pdf", url: "https://arxiv.org/abs/2612.40527" }
+
   - title: "MorphServe: Workload-Aware LLM Serving via Runtime Layer Swapping and KV Cache Resizing"
     venue: "MLSys '26"
     tag: "co-author"
@@ -55,7 +64,7 @@ inference:
       - { label: "pdf", url: "https://arxiv.org/abs/2502.09922" }
 
   - title: "Scorpio: Serving the Right Requests at the Right Time for Heterogeneous SLOs in LLM Inference"
-    venue: "preprint · 2025"
+    venue: "WISE '26 · Best Paper Award"
     tag: "co-author"
     desc: "SLO-aware LLM serving — TTFT/TPOT guards with credit-based batching for workloads with heterogeneous deadlines."
     img:

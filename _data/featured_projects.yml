@@ -8,7 +8,7 @@
   img:
 
 - title: "TensorDex"
-  tag: "storage · SOSP '26"
+  tag: "storage · SOSP '26 · Distinguished Artifact"
   desc: "Tensor-centric storage layer for AI model hubs."
   url: "/assets/demos/tensordex.html"
   img:

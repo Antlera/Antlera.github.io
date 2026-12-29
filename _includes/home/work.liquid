@@ -1,0 +1,42 @@
+{%- comment -%}
+  Papers and their systems as one list, so each work appears once.
+  Shown in full: work the site owner led (any tag but "co-author") or that won an award.
+  A paper with `lead: true` comes first and full width. Everything else follows in one sentence. Papers come from _data/featured_papers.yml;
+  the demo and code links come from the entry with the same name in _projects/.
+{%- endcomment -%}
+{%- assign areas = "training,storage,inference,vis" | split: "," -%}
+<div class="home-work">
+  {%- for lead in (0..1) -%}
+  {%- for a in areas -%}
+    {%- for p in site.data.featured_papers[a] -%}
+      {%- assign turn = 1 -%}{%- if p.lead -%}{%- assign turn = 0 -%}{%- endif -%}
+      {%- assign show = false -%}
+      {%- if p.tag != "co-author" or p.venue contains "Award" -%}{%- assign show = true -%}{%- endif -%}
+      {%- if show and turn == lead -%}
+        {%- assign parts = p.title | split: ": " -%}
+        {%- assign name = parts[0] -%}
+        {%- assign venue = p.venue | split: " · " -%}
+        {%- assign project = site.projects | where: "title", name | first -%}
+        <article{% if p.lead %} class="is-lead"{% endif %}>
+          <p class="work-venue">{{ venue[0] }}{% if venue[1] %} <strong><i class="fa-solid fa-trophy" aria-hidden="true"></i>{{ venue[1] }}</strong>{% endif %}</p>
+          <h3><span>{{ name }}</span> {{ parts[1] }}</h3>
+          <p class="work-links">
+            {% if p.tag %}<span{% if p.tag == "co-author" %} class="is-co"{% endif %}>{{ p.tag }}</span>{% endif %}
+            {% for l in p.links %}{% if l.url != '#' %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ name }}: {{ l.label }}"><i class="fa-solid {% if l.label == 'code' %}fa-code{% else %}fa-file-pdf{% endif %}" aria-hidden="true"></i>{{ l.label }}</a>{% endif %}{% endfor %}
+            {% if project.demo %}<a href="{{ project.demo | relative_url }}" target="_blank" rel="noopener" aria-label="{{ name }}: demo"><i class="fa-solid fa-circle-play" aria-hidden="true"></i>demo</a>{% endif %}
+            {% if project.code and project.code != '#' %}<a href="{{ project.code }}" target="_blank" rel="noopener" aria-label="{{ name }}: code"><i class="fa-solid fa-code" aria-hidden="true"></i>code</a>{% endif %}
+          </p>
+        </article>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- endfor -%}
+</div>
+<p class="home-also">
+  Also a co-author of
+  {% for a in areas %}{% for p in site.data.featured_papers[a] %}{% if p.tag == "co-author" %}{% unless p.venue contains "Award" %}
+    {%- assign name = p.title | split: ": " | first | remove: "Demonstrating " -%}
+    {%- assign project = site.projects | where: "title", name | first -%}
+    <span><a href="{{ project.demo | default: p.links[0].url | relative_url }}" target="_blank" rel="noopener">{{ name }}</a> ({{ p.venue }})</span>
+  {% endunless %}{% endif %}{% endfor %}{% endfor %}
+</p>

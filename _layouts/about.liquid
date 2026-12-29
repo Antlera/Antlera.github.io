@@ -1,54 +1,53 @@
 ---
 layout: default
 ---
-<div class="bebop-page">
-
-  {% include bebop_hero.liquid %}
+<div class="bebop-page bebop-home">
+  <section class="home-intro">
+    <div>
+      {% if page.hero_eyebrow %}<div class="hero-eyebrow">{{ page.hero_eyebrow }}</div>{% endif %}
+      <h1 class="hero-title">Isn't it <span class="underline">so</span> <span class="accent">fun?</span></h1>
+      {% if page.hero_subtitle %}<p class="hero-subtitle">{{ page.hero_subtitle }}</p>{% endif %}
+      {% if page.hero_links %}
+        <div class="hero-links">
+          {% for link in page.hero_links %}
+            <a href="{{ link.url }}"{% if link.external %} target="_blank" rel="noopener"{% endif %}>{% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}{{ link.label }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+    <figure class="hero-portrait">
+      <img src="{{ '/assets/img/profile-bebop-home.webp' | relative_url }}" alt="Illustrated portrait of Tingfeng Lan" width="640" height="640">
+    </figure>
+  </section>
 
   {% if page.about_blurb %}
-    <section class="bebop-section bebop-blurb">
-      <div class="clearfix">{{ content }}</div>
+    <section class="home-block clearfix">{{ content }}</section>
+  {% endif %}
+
+  {% if page.news %}
+    <section class="home-block">
+      <h2 class="home-rule" id="news"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i>news</h2>
+      {% include bebop_news.liquid limit=3 %}
+      <p class="bebop-more"><a href="{{ '/news/' | relative_url }}">→ all news</a></p>
     </section>
   {% endif %}
 
-  {% if page.selected_papers %}
-    <section class="bebop-section">
-      {% include bebop_section_rule.liquid title="selected papers" id="papers" %}
-      {% include bebop_papers_tabs.liquid %}
+  {% if page.selected_papers or page.featured_projects %}
+    <section class="home-block">
+      <h2 class="home-rule" id="work"><i class="fa-solid fa-flask" aria-hidden="true"></i>selected work</h2>
+      {% include home/work.liquid %}
       <p class="bebop-more">
-        <a href="{{ '/publications/' | relative_url }}">→ see all publications</a>
-      </p>
-    </section>
-  {% endif %}
-
-  {% if page.featured_projects %}
-    <section class="bebop-section">
-      {% include bebop_section_rule.liquid title="projects / systems" id="projects" %}
-      {% include bebop_projects_grid.liquid %}
-      <p class="bebop-more">
+        <a href="{{ '/publications/' | relative_url }}">→ all papers</a>
         <a href="{{ '/projects/' | relative_url }}">→ all projects</a>
       </p>
     </section>
   {% endif %}
 
-  {% if page.news %}
-    <section class="bebop-section">
-      {% include bebop_section_rule.liquid title="news" id="news" %}
-      {% include bebop_news.liquid limit=5 %}
-      <p class="bebop-more">
-        <a href="{{ '/news/' | relative_url }}">→ all news</a>
-      </p>
-    </section>
-  {% endif %}
-
   {% if site.latest_posts.enabled %}
-    <section class="bebop-section">
-      {% include bebop_section_rule.liquid title="thoughts" id="thoughts" %}
+    <section class="home-block">
+      <h2 class="home-rule" id="thoughts"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i>thoughts</h2>
       {% include bebop_writing.liquid limit=5 %}
-      <p class="bebop-more">
-        <a href="{{ '/blog/' | relative_url }}">→ all thoughts</a>
-      </p>
+      <p class="bebop-more"><a href="{{ '/blog/' | relative_url }}">→ all thoughts</a></p>
     </section>
   {% endif %}
-
 </div>
